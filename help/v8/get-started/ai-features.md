@@ -5,6 +5,7 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
+hide: true
 exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,7 +35,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 94b03771901dce05d1f0ddf1f9db6eb8a4b3a9c5
+source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
 workflow-type: tm+mt
 source-wordcount: '2485'
 ht-degree: 0%
@@ -55,9 +56,9 @@ Coworkerは、Campaign MCP サーバーを介してCampaign インスタンス�
 
 次のグループ化されたリンクを使用して、必要なトピックにジャンプします。
 
-* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[同僚へのアクセス &#x200B;](#access-coworker)、[その仕組み](#how-it-works)、[使い始める](#get-started)
-* **スキル：** [実行できること](#what-you-can-do)、[提案されたプロンプト &#x200B;](#suggested-prompts)、[例：アイデアからオファーの電子メールまで](#example)
-* **制御と安全性：** [組み込みのガードレール &#x200B;](#guardrails)、[現在のスコープ &#x200B;](#scope)
+* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[同僚へのアクセス ](#access-coworker)、[その仕組み](#how-it-works)、[使い始める](#get-started)
+* **スキル：** [実行できること](#what-you-can-do)、[提案されたプロンプト ](#suggested-prompts)、[例：アイデアからオファーの電子メールまで](#example)
+* **制御と安全性：** [組み込みのガードレール ](#guardrails)、[現在のスコープ ](#scope)
 * **ヘルプ：** [FAQ](#faq)
 
 ## Cowakerについて {#about-cx-coworker}
@@ -66,8 +67,8 @@ Adobe Workfrontは、Adobeの会話型エクスペリエンスとビジネスア
 
 詳しくは、同僚のドキュメントを参照してください。
 
-* [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
-* [同僚チャットの使用例](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
+* [同僚チャットの基本](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
+* [同僚チャットの使用例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
 
 ## 同僚にアクセス {#access-coworker}
 
@@ -88,7 +89,7 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 
    ![](assets/coworker-side-panel.png){width="100%"}
 
-表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト &#x200B;](#suggested-prompts)を参照してください。
+表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト ](#suggested-prompts)を参照してください。
 
 ### Coworker アプリケーションを開く {#access-coworker-app}
 
@@ -112,7 +113,7 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 | **ナビゲーション** | パネルコントロール新しいチャットを開始するには、パネルを展開して閉じます | **[!UICONTROL 新しいチャット]**、**[!UICONTROL ホーム]**、**[!UICONTROL チャット]**、**[!UICONTROL アーティファクト]**&#x200B;および&#x200B;**[!UICONTROL カスタマイズ]**&#x200B;のナビゲーションパネル、および最近の会話 |
 | **キャンペーンスキル** | 共通のスキル | 共通のスキル |
 
-アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
+アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
 
 ## 仕組み {#how-it-works}
 
@@ -418,6 +419,6 @@ Campaign インターフェイスのページからCoworkerを開くと、その
 
 +++**Campaignのスキルとツールの完全なリストはどこにありますか？**
 
-[Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
+[Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
 
 +++
