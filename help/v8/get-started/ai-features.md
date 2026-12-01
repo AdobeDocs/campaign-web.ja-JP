@@ -56,9 +56,9 @@ Coworkerは、Campaign MCP サーバーを介してCampaign インスタンス�
 
 次のグループ化されたリンクを使用して、必要なトピックにジャンプします。
 
-* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[同僚へのアクセス ](#access-coworker)、[その仕組み](#how-it-works)、[使い始める](#get-started)
-* **スキル：** [実行できること](#what-you-can-do)、[提案されたプロンプト ](#suggested-prompts)、[例：アイデアからオファーの電子メールまで](#example)
-* **制御と安全性：** [組み込みのガードレール ](#guardrails)、[現在のスコープ ](#scope)
+* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[同僚へのアクセス &#x200B;](#access-coworker)、[その仕組み](#how-it-works)、[使い始める](#get-started)
+* **スキル：** [実行できること](#what-you-can-do)、[提案されたプロンプト &#x200B;](#suggested-prompts)、[例：アイデアからオファーの電子メールまで](#example)
+* **制御と安全性：** [組み込みのガードレール &#x200B;](#guardrails)、[現在のスコープ &#x200B;](#scope)
 * **ヘルプ：** [FAQ](#faq)
 
 ## Cowakerについて {#about-cx-coworker}
@@ -89,7 +89,7 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 
    ![](assets/coworker-side-panel.png){width="100%"}
 
-表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト ](#suggested-prompts)を参照してください。
+表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト &#x200B;](#suggested-prompts)を参照してください。
 
 ### Coworker アプリケーションを開く {#access-coworker-app}
 
