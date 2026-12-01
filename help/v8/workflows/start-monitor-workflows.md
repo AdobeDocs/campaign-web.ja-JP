@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 100%
+source-wordcount: '583'
+ht-degree: 97%
 ---
 # ワークフローの開始と監視 {#start-monitor}
 
@@ -23,6 +23,8 @@ ht-degree: 100%
 ## ワークフローを開始 {#start}
 
 ワークフローを開始するには、**[!UICONTROL ワークフロー]**&#x200B;メニューまたは関連するキャンペーンに移動し、キャンバスの右上隅にある「**[!UICONTROL 開始]**」ボタンをクリックします。
+
+有効なアクティビティに無効なアクティビティからのデータが必要な場合、ワークフローを開始できません。 [詳細情報](orchestrate-activities.md#manage)
 
 ワークフローが実行されると、ワークフローの最後に達するまで、キャンバス内の各アクティビティが順番に実行されます。
 

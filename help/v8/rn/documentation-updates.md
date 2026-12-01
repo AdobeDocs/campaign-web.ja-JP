@@ -12,19 +12,23 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '167'
+ht-degree: 83%
 ---
 # ドキュメントの更新 {#latest-updates}
 
 このページでは、Adobe Campaign Web のドキュメントの更新をすべて掲載しています。
 
+## 2026年11月 {#november-2026}
+
+* 無効なアクティビティに関するメモを追加しました：有効なアクティビティに無効なアクティビティからのデータが必要な場合、ワークフローを開始できません。 代わりにアクティビティを一時停止します。 [詳細情報](../workflows/orchestrate-activities.md#manage)
+
 ## 2026年6月 {#june-2026}
 
-* CJK 言語（日本語、韓国語、簡体字中国語、繁体字中国語）をターゲットにするダイレクトメール配信のエンコーディング要件に関するメモを追加しました。 デフォルトの Latin-1（1252）エンコーディングでは CJK 文字を表すことができないので、ファイルのプレビューが空になります。 ユーザーは、抽出形式の設定で UTF-8（65001）を選択する必要があります。 [詳細を表示](../direct-mail/content-direct-mail.md)
-* メールトラッキングピクセルに対する CNIL ガイダンスと、関連する Adobe Campaign 機能のページを追加しました。 [詳細を表示](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
+* CJK 言語（日本語、韓国語、簡体字中国語、繁体字中国語）をターゲットにするダイレクトメール配信のエンコーディング要件に関するメモを追加しました。 デフォルトの Latin-1（1252）エンコーディングでは CJK 文字を表すことができないので、ファイルのプレビューが空になります。 ユーザーは、抽出形式の設定で UTF-8（65001）を選択する必要があります。 [詳細情報](../direct-mail/content-direct-mail.md)
+* メールトラッキングピクセルに対する CNIL ガイダンスと、関連する Adobe Campaign 機能のページを追加しました。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
 
 ## 2025 年 12 月 {#december-2025}
 
