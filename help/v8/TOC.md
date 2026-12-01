@@ -6,10 +6,10 @@ title: Adobe Campaign Web ドキュメント
 description: Campaign web ドキュメント
 breadcrumb-title: Campaign web ユーザーインターフェイス
 nudge: true
-source-git-commit: b1159f7f6d255f739c8344037f1ff1ffa6dc50fa
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
-source-wordcount: '1082'
-ht-degree: 98%
+source-wordcount: '1085'
+ht-degree: 97%
 ---
 
 # Adobe Campaign Web ドキュメント {#v8}
@@ -34,6 +34,7 @@ ht-degree: 98%
   + [属性を選択してお気に入りに追加](get-started/attributes.md)
   + [権限](get-started/permissions.md)
   + [Campaign web およびクライアントコンソール](get-started/capability-matrix.md)
+  + [AIを活用する](get-started/ai-features.md)
   + [Campaign Standard から v8 へ](rn/acs-migration.md)
   + {hide-from-toc}[AI を活用したコンテキストヘルプ](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
