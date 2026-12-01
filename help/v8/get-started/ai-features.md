@@ -66,8 +66,8 @@ Adobe Workfrontは、Adobeの会話型エクスペリエンスとビジネスア
 
 詳しくは、同僚のドキュメントを参照してください。
 
-* [同僚チャットの基本](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
-* [同僚チャットの使用例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
+* [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
+* [同僚チャットの使用例](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
 
 ## 同僚にアクセス {#access-coworker}
 
@@ -112,7 +112,7 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 | **ナビゲーション** | パネルコントロール新しいチャットを開始するには、パネルを展開して閉じます | **[!UICONTROL 新しいチャット]**、**[!UICONTROL ホーム]**、**[!UICONTROL チャット]**、**[!UICONTROL アーティファクト]**&#x200B;および&#x200B;**[!UICONTROL カスタマイズ]**&#x200B;のナビゲーションパネル、および最近の会話 |
 | **キャンペーンスキル** | 共通のスキル | 共通のスキル |
 
-アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
+アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
 
 ## 仕組み {#how-it-works}
 
@@ -418,6 +418,6 @@ Campaign インターフェイスのページからCoworkerを開くと、その
 
 +++**Campaignのスキルとツールの完全なリストはどこにありますか？**
 
-[Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
+[Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
 
 +++
