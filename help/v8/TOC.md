@@ -6,7 +6,7 @@ title: Adobe Campaign Web ドキュメント
 description: Campaign web ドキュメント
 breadcrumb-title: Campaign web ユーザーインターフェイス
 nudge: true
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 97%
@@ -34,7 +34,7 @@ ht-degree: 97%
   + [属性を選択してお気に入りに追加](get-started/attributes.md)
   + [権限](get-started/permissions.md)
   + [Campaign web およびクライアントコンソール](get-started/capability-matrix.md)
-  + {hide-from-toc}[AIの操作](get-started/ai-features.md)
+  + [AIを活用する](get-started/ai-features.md)
   + [Campaign Standard から v8 へ](rn/acs-migration.md)
   + {hide-from-toc}[AI を活用したコンテキストヘルプ](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
@@ -310,7 +310,7 @@ ht-degree: 97%
     + [スキーマの作成と公開](administration/schemas-create-publish.md)
     + [カスタムフォームの操作](administration/schemas-custom-forms.md)
   + {hide-from-toc}[カスタムフィールドの設定](administration/custom-fields.md)
-  + [&#x200B; [!DNL Campaign]  オプションの設定](administration/options.md)
+  + [ [!DNL Campaign]  オプションの設定](administration/options.md)
   + [タイムゾーン管理](administration/timezone-management.md)
   + 外部アカウント {#external-accounts}
     + [外部アカウントの作成](administration/create-external-account.md)
