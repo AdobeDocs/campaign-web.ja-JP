@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 75%
+ht-degree: 77%
 ---
 # 配信レポートの基本を学ぶ {#reports}
 
@@ -71,7 +71,7 @@ Adobe Campaign には、配信ごとにアクセス可能な複数のタイプ�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="LINE配信の概要"
+>title="LINE 配信の概要"
 >abstract="LINE配信の配信、配信メッセージ、配信エラーを表示します。"
 
 >[!CONTEXTUALHELP]
@@ -91,5 +91,5 @@ Adobe Campaign には、配信ごとにアクセス可能な複数のタイプ�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="LINE配信スループット"
+>title="LINE 配信スループット"
 >abstract="**配信スループット** レポートは、指定された期間内のLINE メッセージの配信速度を示します。"

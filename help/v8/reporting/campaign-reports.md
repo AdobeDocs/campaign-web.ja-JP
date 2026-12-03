@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # キャンペーンレポートの基本を学ぶ {#campaign-reports}
 
@@ -68,19 +68,19 @@ ht-degree: 86%
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="配信の概要"
->abstract="LINEの配信メッセージ、配信メッセージ、配信エラーを表示します。"
+>abstract="LINE の配信予定メッセージ、配信済みメッセージ、配信エラーを表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="初期ターゲットオーディエンス統計"
->abstract="LINE配信が実行される前に、最初のターゲット母集団と除外されたプロファイルを確認します。"
+>abstract="LINE 配信が実行される前に、最初のターゲット母集団と除外されたプロファイルを確認します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
 >title="実行統計"
->abstract="配信されたメッセージやエラーなど、LINE メッセージの処理と配信の結果を確認します。"
+>abstract="配信済みメッセージとエラーを含む、LINE メッセージの処理と配信の結果を確認します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="クリックストリーム"
->abstract="LINE配信の受信者によって生成された追跡されたリンクアクティビティを表示します。"
+>abstract="LINE 配信の受信者により生成された追跡対象のリンクアクティビティを表示します。"
