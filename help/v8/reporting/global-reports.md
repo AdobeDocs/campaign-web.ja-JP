@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 78%
+ht-degree: 100%
 ---
 # グローバルレポートの基本を学ぶ {#global-report-gs}
 
@@ -58,7 +58,7 @@ ht-degree: 78%
 
 1. 「**[!UICONTROL フォルダーを選択]**」フィールドで、特定のフォルダーから配信またはキャンペーンをターゲットにするかどうかを選択します。
 
-   ![&#x200B; 配信またはキャンペーンを選択するための「フォルダーを選択」フィールドを示すスクリーンショット](assets/global_report_manage_2.png){zoomable="yes"}
+   ![ 配信またはキャンペーンを選択するための「フォルダーを選択」フィールドを示すスクリーンショット](assets/global_report_manage_2.png){zoomable="yes"}
 
 1. 「**[!UICONTROL ルールを追加]**」をクリックしてクエリの作成を開始し、レポートデータをより適切にフィルタリングします。 [詳しくは、クエリモデラーの使用方法を参照してください](../query/query-modeler-overview.md)。
 
@@ -68,25 +68,25 @@ ht-degree: 78%
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="LINE配信の概要"
->abstract="LINEの配信メッセージ、配信メッセージ、配信エラーを表示します。"
+>title="LINE 配信の概要"
+>abstract="LINE の配信予定メッセージ、配信済みメッセージ、配信エラーを表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
 >title="LINE ターゲットオーディエンス"
->abstract="LINE配信がターゲットとするオーディエンスと、その配信結果を表示します。"
+>abstract="LINE 配信でターゲットにするオーディエンスと、結果として生成される配信結果を表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
->title="LINE配信の統計"
->abstract="配信メッセージ、配信メッセージ、配信エラーなど、LINE メッセージの主要な配信結果を表示します。"
+>title="LINE 配信統計"
+>abstract="配信予定メッセージ、配信済みメッセージ、配信エラーを含む、LINE メッセージの主要な配信結果を表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
->title="LINEの除外の原因"
->abstract="対象プロファイルがLINE配信から除外された理由（適格性、検証、設定ルールなど）を表示します。"
+>title="LINE 除外の理由"
+>abstract="実施要件、検証、設定ルールなど、ターゲットプロファイルが LINE 配信から除外された理由を表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
->title="LINE配信スループット"
->abstract="LINE メッセージの送信率を経時的に表示します。"
+>title="LINE 配信スループット"
+>abstract="LINE メッセージの送信率の推移を表示します。"
