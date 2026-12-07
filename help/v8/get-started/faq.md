@@ -24,7 +24,7 @@ ht-degree: 100%
 
 +++ 新しい web ユーザーインターフェイスにアクセスするには、どのバージョンの Adobe Campaign を使用する必要がありますか？
 
-新しいユーザーインターフェイスにアクセスするには、Adobe Campaign バージョン 8.6 が必要で、[Adobe Identity Management System（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}が必須です。 IMS に関するその他の情報について詳しくは、[こちら](https://experienceleague.adobe.com/ja/docs/campaign/technotes-ac/tn-new/migrate-users-to-ims){target="_blank"}を参照してください。 Adobe Campaign Managed Cloud Services のお客様で、新しいリリースへのアップグレードに関するその他の情報をお求めの場合は、担当のトランジションマネージャーにお問い合わせください。
+新しいユーザーインターフェイスにアクセスするには、Adobe Campaign バージョン 8.6 が必要で、[Adobe ID 管理システム（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}が必須です。 IMS に関するその他の情報について詳しくは、[こちら](https://experienceleague.adobe.com/ja/docs/campaign/technotes-ac/tn-new/migrate-users-to-ims){target="_blank"}を参照してください。 Adobe Campaign Managed Cloud Services のお客様で、新しいリリースへのアップグレードに関するその他の情報をお求めの場合は、担当のトランジションマネージャーにお問い合わせください。
 
 +++
 
