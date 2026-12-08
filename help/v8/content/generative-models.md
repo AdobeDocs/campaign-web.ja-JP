@@ -20,18 +20,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '560'
+source-wordcount: '515'
 ht-degree: 100%
 ---
 # 生成モデルの作成と管理 {#generative-models}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn3"
->title="画像生成モデルの統合"
->abstract="標準およびカスタムの Firefly モデルと承認済みのサードパーティ画像モデルとのシームレスな統合によって、画像を生成する際の柔軟性、コントロール、ブランドの整合性を高めます。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 ビルトインモデル、カスタム Firefly モデル、サードパーティの画像生成プロバイダーなどを用いて AI 画像作成機能を拡張して、特定のニーズに対応し、ブランドの整合性を向上させることができます。
 

@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Adobe Campaign web ユーザーインターフェイスドキュメント {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Adobe Campaign Web 製品とドキュメントの最新の機能強化につい�
 >[!BEGINTABS]
 
 
->[!TAB 2026年3月リリース]
+>[!TAB 9月26日リリース ]
 
-3月リリースが公開されました。 Campaign Web ユーザーインターフェイスで新しい機能と機能強化が利用可能になりました。 主な内容：
+9月リリースが公開されました。 Campaign Web ユーザーインターフェイスで新しい機能と機能強化が利用可能になりました。 主な内容：
 
-* **スキーマ作成（GA）** - Campaign Web UI で直接スキーマを作成および管理します。
-* **E メールデザイナー（LA）のテーマ** - 再利用可能なテーマのスタイルと変数を適用して、メールコンテンツをブランドに一致させます。
-* **ワークフローの機能強化** - **自動配信**&#x200B;および&#x200B;**開始**&#x200B;のアクティビティが利用可能になり、**結合**&#x200B;では OR オプションがサポートされるようになりました。 ワークフローに複数の分岐を追加することもできます。
+* **LINE チャネル** - スタンドアロン配信またはワークフローで、テキスト、画像、またはビデオ コンテンツを使用して、LINE メッセージを作成し、他のチャネルと共に送信します。
+* **追加の承認タイプ** - コンテンツとターゲットの承認に加えて、Campaign配信に予算と配信開始の承認が必要になるようになりました。
+* **外部データベースのエンリッチメント** – 外部データベースのデータを&#x200B;**エンリッチメント**&#x200B;または&#x200B;**オーディエンスを構築** アクティビティでエンリッチメントできるようになりました。
 
 概要の全文について詳しくは、リリースノートを参照してください。
 
@@ -152,6 +152,6 @@ Campaign web ユーザーインターフェイスに関するよくある質問�
 
 ## その他のリソース
 
-* [Adobe Campaign の製品説明](https://helpx.adobe.com/jp/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
+* [Adobe Campaign の製品説明](https://helpx.adobe.com/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
 * [Adobe Campaign v8 のドキュメント](https://experienceleague.adobe.com/docs/campaign-v8.html?lang=ja){target="_blank"}
 * [メールトラッキングピクセルと CNIL ガイダンス](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}

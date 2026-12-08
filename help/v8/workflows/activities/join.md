@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
+source-wordcount: '427'
 ht-degree: 96%
 ---
 # 結合 {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="ワークフローの複数の分岐と結合アクティビティ"
->abstract="複数の分岐がサポートされるようになりました。 分岐を使用する代わりに、ツールバーの「分岐を追加」をクリックできます。 また、AND 結合アクティビティも改善されました。 これは、AND と OR の結合オプションを選択できる汎用的な結合アクティビティになりました。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"

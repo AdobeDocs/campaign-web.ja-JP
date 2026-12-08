@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
-ht-degree: 88%
+source-wordcount: '2734'
+ht-degree: 87%
 ---
 # エンリッチメント {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="外部データベースの強化"
+>abstract="「エンリッチメント」または「オーディエンスを構築」アクティビティで、外部データベースのデータをエンリッチメントできるようになりました。"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -160,10 +166,10 @@ ht-degree: 88%
 外部データベースフィールドを追加するには、次の手順に従います。
 
 1. アクティビティペインの&#x200B;**[!UICONTROL エンリッチメントデータ]** セクションで、**[!UICONTROL 外部データベースフィールドを追加]**&#x200B;をクリックします。
-1. 使用するFDA外部アカウントを選択し、使用するテーブルの名前を参照または入力します。
-1. 必要な列を選択し、**追加**&#x200B;をクリックします。
+1. 使用するFDA外部アカウントをSelectしてから、使用するテーブルの名前を参照または入力します。
+1. 必要な列をSelectし、**追加**&#x200B;をクリックします。
 
-   外部データベース ボタンを表示する![&#x200B; スクリーンショット &#x200B;](../assets/workflow-enrichment8.png)
+   外部データベース ボタンを表示する![ スクリーンショット ](../assets/workflow-enrichment8.png)
 
 1. **[!UICONTROL 紐付け条件]** セクションで、**[!UICONTROL Source]**&#x200B;属性と&#x200B;**[!UICONTROL Destination]**&#x200B;外部列を定義して、データを紐付けます。 **[!UICONTROL 結合を追加]**&#x200B;をクリックすると、複数の結合を追加できます。
 
@@ -181,7 +187,7 @@ ht-degree: 88%
 
 1. 必要に応じて、**[!UICONTROL フィルターを作成]**&#x200B;をクリックして、クエリモデラーを使用して外部データをフィルタリングします。 [詳しくは、クエリモデラーの操作方法を参照してください](../../query/query-modeler-overview.md)。
 
-   外部データベース設定を示す![&#x200B; スクリーンショット &#x200B;](../assets/workflow-enrichment8.png)
+   外部データベース設定を示す![ スクリーンショット ](../assets/workflow-enrichment8.png)
 
 追加されたフィールドには、アクティビティ名とテーブル名を使用してラベルが付けられます。
 
@@ -253,7 +259,7 @@ ht-degree: 88%
 
 ワークフロー内で、エンリッチメントアクティビティから取得したオファーを配信で使用する場合は、次の手順に従います。
 
-1. 配信アクティビティを開き、コンテンツ編集に移動します。 「**[!UICONTROL オファー設定]**」ボタンをクリックし、ドロップダウンリストでオファーに対応する&#x200B;**[!UICONTROL オファースペース]**&#x200B;を選択します。
+1. 配信アクティビティを開き、コンテンツ編集に移動します。 「**[!UICONTROL オファー設定]**」ボタンをクリックし、ドロップダウンリストでオファーに対応する&#x200B;**[!UICONTROL オファースペース]**を選択します。
 エンリッチメントアクティビティからのオファーのみを表示する場合は、**[!UICONTROL 提案]**&#x200B;の数を 0 に設定し、変更を保存します。
 
    ![](../assets/offers-settings.png)
