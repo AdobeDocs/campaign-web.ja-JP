@@ -27,7 +27,7 @@ Adobe Campaign は、メール、プッシュ、SMS チャネルの強制隔離�
 
 >[!CAUTION]
 >
->Adobe Campaign の強制隔離では、大文字と小文字が区別されます。
+>Adobe Campaign の強制隔離では、大文字と小文字を区別します。
 
 ## 強制隔離とは {#quarantines-what}
 

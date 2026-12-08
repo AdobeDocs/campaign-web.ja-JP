@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 22%
+source-wordcount: '213'
+ht-degree: 25%
 ---
 # LINE メッセージの基本を学ぶ {#get-started-line}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn1"
+>title="LINE チャネル"
+>abstract="Adobe CampaignがLINE チャネルをサポートするようになりました。 テキスト、画像、動画コンテンツ、スタンドアロン配信、ワークフローなどを使用して、LINE メッセージを作成、送信できます。"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 LINE は、無料のインスタントメッセージ、音声およびビデオ通話用のアプリケーションで、すべてのモバイルデバイスと PC で利用できます。 Adobe Campaign を使用して、LINE メッセージを送信できます。 スタンドアロン配信またはワークフローで、他のチャネルと並行してLINEを使用します。
 

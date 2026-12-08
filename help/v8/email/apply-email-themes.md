@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
+source-wordcount: '2032'
 ht-degree: 100%
 ---
 # メールコンテンツへのテーマの追加 {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="E メールデザイナー（LA）のテーマ"
->abstract="再利用可能なテーマスタイルと変数を適用すると、メールコンテンツのブランドとの一貫性を維持できます。 この機能は、一連の組織でのみ使用できます（限定提供）。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"

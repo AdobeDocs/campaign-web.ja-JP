@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
-ht-degree: 88%
+source-wordcount: '2734'
+ht-degree: 87%
 ---
 # エンリッチメント {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="外部データベースの強化"
+>abstract="「エンリッチメント」または「オーディエンスを構築」アクティビティで、外部データベースのデータをエンリッチメントできるようになりました。"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -160,8 +166,8 @@ ht-degree: 88%
 外部データベースフィールドを追加するには、次の手順に従います。
 
 1. アクティビティペインの&#x200B;**[!UICONTROL エンリッチメントデータ]** セクションで、**[!UICONTROL 外部データベースフィールドを追加]**&#x200B;をクリックします。
-1. 使用するFDA外部アカウントを選択し、使用するテーブルの名前を参照または入力します。
-1. 必要な列を選択し、**追加**&#x200B;をクリックします。
+1. 使用するFDA外部アカウントをSelectしてから、使用するテーブルの名前を参照または入力します。
+1. 必要な列をSelectし、**追加**&#x200B;をクリックします。
 
    外部データベース ボタンを表示する![&#x200B; スクリーンショット &#x200B;](../assets/workflow-enrichment8.png)
 

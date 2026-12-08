@@ -23,12 +23,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '932'
-ht-degree: 57%
+source-wordcount: '967'
+ht-degree: 56%
 ---
 # 承認プロセスの管理 {#campaign-approvals}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn2"
+>title="その他の承認タイプ"
+>abstract="コンテンツとターゲットの承認に加えて、キャンペーン配信に予算と配信の開始の承認を必要とできるようになりました。"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!IMPORTANT]
 >
