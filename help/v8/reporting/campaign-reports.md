@@ -82,5 +82,5 @@ ht-degree: 100%
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
->title="クリックストリーム"
+>title="生成されたクリックストリーム"
 >abstract="LINE 配信の受信者により生成された追跡対象のリンクアクティビティを表示します。"
