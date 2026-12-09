@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 77%
+ht-degree: 100%
 ---
 # 配信レポートの基本を学ぶ {#reports}
 
@@ -72,24 +72,24 @@ Adobe Campaign には、配信ごとにアクセス可能な複数のタイプ�
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="LINE 配信の概要"
->abstract="LINE配信の配信、配信メッセージ、配信エラーを表示します。"
+>abstract="LINE 配信の配信予定メッセージ、配信済みメッセージ、配信エラーを表示します。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
 >title="LINE ターゲット母集団"
->abstract="**ターゲット母集団**&#x200B;のグラフとテーブルには、LINE オーディエンスに関連するデータが表示されます。配信するメッセージと除外です。"
+>abstract="**ターゲット母集団**&#x200B;グラフおよび表には、LINE オーディエンスに関連するデータ（配信メッセージ数と除外件数）が表示されます。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
->title="LINEの全体統計"
->abstract="**全体統計** レポートには、送信されたLINE メッセージのデータが表示されます。成功とエラーです。"
+>title="LINE の全体的な統計"
+>abstract="**全体的な統計**&#x200B;レポートには、送信された LINE メッセージのデータ（成功およびエラー）が表示されます。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
->title="LINEの除外"
->abstract="**除外** グラフとテーブルには、除外されたプロファイルがLINE メッセージを受信できなかった理由が表示されます。"
+>title="LINE の除外"
+>abstract="**除外**&#x200B;グラフと表には、除外されたプロファイルが LINE メッセージを受信できなかった理由が表示されます。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="LINE 配信スループット"
->abstract="**配信スループット** レポートは、指定された期間内のLINE メッセージの配信速度を示します。"
+>abstract="**配信スループット**&#x200B;レポートには、指定した期間内の LINE メッセージの配信速度が表示されます。"
