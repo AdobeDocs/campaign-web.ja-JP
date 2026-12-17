@@ -64,7 +64,7 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 
    ![](assets/coworker-side-panel.png){width="100%"}
 
-表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト ](coworker-what-you-can-do.md#suggested-prompts)を参照してください。
+表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト &#x200B;](coworker-what-you-can-do.md#suggested-prompts)を参照してください。
 
 ## Coworker アプリケーションを開く {#access-coworker-app}
 

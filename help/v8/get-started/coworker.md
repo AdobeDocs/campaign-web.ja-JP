@@ -55,9 +55,9 @@ Coworkerは、Campaign MCP サーバーを介してCampaign インスタンス�
 
 次のグループ化されたリンクを使用して、必要なトピックにジャンプします。
 
-* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[仕組み](#how-it-works)、[入門](#get-started)、[同僚へのアクセス ](coworker-access.md)
-* **スキル：** [実行できること](coworker-what-you-can-do.md)、[提案されたプロンプト ](coworker-what-you-can-do.md#suggested-prompts)、[例：アイデアからオファーの電子メールまで](coworker-what-you-can-do.md#example)
-* **制御と安全性：** [組み込みのガードレール ](coworker-guardrails.md#guardrails)、[現在のスコープ ](coworker-guardrails.md#scope)
+* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[仕組み](#how-it-works)、[入門](#get-started)、[同僚へのアクセス &#x200B;](coworker-access.md)
+* **スキル：** [実行できること](coworker-what-you-can-do.md)、[提案されたプロンプト &#x200B;](coworker-what-you-can-do.md#suggested-prompts)、[例：アイデアからオファーの電子メールまで](coworker-what-you-can-do.md#example)
+* **制御と安全性：** [組み込みのガードレール &#x200B;](coworker-guardrails.md#guardrails)、[現在のスコープ &#x200B;](coworker-guardrails.md#scope)
 * **ヘルプ：** [FAQ](coworker-guardrails.md#faq)
 
 ## Cowakerについて {#about-cx-coworker}

@@ -79,7 +79,7 @@ Adobe Campaign Web 製品とドキュメントの最新の機能強化につい�
 [![「詳細情報」ボタン](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
 
 
->Campaign Web]の[!TAB 同僚
+>[!TAB Campaign Webの 同僚]
 
 Campaign Webで&#x200B;**Adobe Coworker**&#x200B;を使用できるようになりました。 日常的な言語で、キャンペーン、ワークフロー、配信の検索、ワークフローの構築と監視、配信の作成と更新、データモデルの調査などを、変更前にユーザー自身の承認を得て行うことができます。
 
