@@ -6,9 +6,9 @@ title: Adobe Campaign Web ドキュメント
 description: Campaign web ドキュメント
 breadcrumb-title: Campaign web ユーザーインターフェイス
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1099'
 ht-degree: 97%
 ---
 
@@ -34,10 +34,14 @@ ht-degree: 97%
   + [属性を選択してお気に入りに追加](get-started/attributes.md)
   + [権限](get-started/permissions.md)
   + [Campaign web およびクライアントコンソール](get-started/capability-matrix.md)
-  + [AIを活用する](get-started/ai-features.md)
   + [Campaign Standard から v8 へ](rn/acs-migration.md)
   + {hide-from-toc}[AI を活用したコンテキストヘルプ](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
++ Coworker {#coworker}
+  + [Campaign Webでの共同作業](get-started/coworker.md)
+  + [Adobe Workfrontへのアクセスと導入の相談](get-started/coworker-access.md)
+  + [実行できること](get-started/coworker-what-you-can-do.md)
+  + [ガードレールとFAQ](get-started/coworker-guardrails.md)
 + メッセージ {#msg}
   + [メッセージの基本を学ぶ](msg/gs-messages.md)
   + [配信へのアクセス](msg/gs-deliveries.md)

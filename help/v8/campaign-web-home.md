@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f151003c2cda09a454a8280720c92dd0e84fb1d1
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 89%
+source-wordcount: '752'
+ht-degree: 84%
 ---
 # Adobe Campaign web ユーザーインターフェイスドキュメント {#campaign-documentation}
 
@@ -77,6 +77,13 @@ Adobe Campaign Web 製品とドキュメントの最新の機能強化につい�
 概要の全文について詳しくは、リリースノートを参照してください。
 
 [![「詳細情報」ボタン](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
+
+
+>[!TAB Campaign Webの 同僚]
+
+Campaign Webで&#x200B;**Adobe Coworker**&#x200B;を使用できるようになりました。 日常的な言語で、キャンペーン、ワークフロー、配信の検索、ワークフローの構築と監視、配信の作成と更新、データモデルの調査などを、変更前にユーザー自身の承認を得て行うことができます。
+
+[![「詳細情報」ボタン](assets/do-not-localize/learn-more-button.svg)](get-started/coworker.md)
 
 
 >[!TAB コンテンツを生成]

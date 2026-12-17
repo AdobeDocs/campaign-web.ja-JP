@@ -1,11 +1,11 @@
 ---
-title: AIを活用する
-description: Campaign WebでAdobe Coworkerを使用すると、Adobe Campaign インスタンスを自然言語で検索、構築、モニタリングできます
+title: 実行できること
+description: Adobe CampaignでAdobe Coworkerを利用する方法について、サンプルプロンプト、各ページに表示されるプロンプト、例をご覧ください
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# AIを活用する {#ai-features}
+# 実行できること {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**このページで：** Campaign WebからAdobe Coworkerを開く方法、Adobe Campaign インスタンスで実行する必要がある操作、最初に実行するプロンプト、管理できるガードレールについて説明します。
+**このページ：**&#x200B;最初にプロンプトを表示するAdobe Campaignで、共同作業者に何を依頼できるか、1回の会話がアイデアからオファーの電子メールに移行する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-Adobe Coworkerは、Adobeの顧客体験向け会話型エクスペリエンスを提供しています。 Campaign Webでは、必要な内容を日常言語で記述し、同僚がワークフロー、配信、レポート、データモデルなどの実際のCampaign オブジェクトを検索、ビルド、チェック、レポートします。 何かを変更する前に承認を求められます。
-
-Coworkerは、Campaign MCP サーバーを介してCampaign インスタンスに接続し、常に独自のAdobe ログイン権限とCampaign権限で動作します。
-
-## クイックナビゲーション {#quick-navigation}
-
-次のグループ化されたリンクを使用して、必要なトピックにジャンプします。
-
-* **対話型AIと同僚：** [同僚について](#about-cx-coworker)、[同僚へのアクセス &#x200B;](#access-coworker)、[その仕組み](#how-it-works)、[使い始める](#get-started)
-* **スキル：** [実行できること](#what-you-can-do)、[提案されたプロンプト &#x200B;](#suggested-prompts)、[例：アイデアからオファーの電子メールまで](#example)
-* **制御と安全性：** [組み込みのガードレール &#x200B;](#guardrails)、[現在のスコープ &#x200B;](#scope)
-* **ヘルプ：** [FAQ](#faq)
-
-## Cowakerについて {#about-cx-coworker}
-
-Adobe Workfrontは、Adobeの会話型エクスペリエンスとビジネスアプリケーションを統合して業務の効率化を図り、Adobeのアプリケーション全体で顧客体験とマーケティングワークフローを自動化するのに役立ちます。 手作業による設定ステップを一度に実行する代わりに、ビジネス目標を自然言語で記述し、作業の計画、実行、検証を実施します。
-
-詳しくは、同僚のドキュメントを参照してください。
-
-* [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
-* [同僚チャットの使用例](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
-
-## 同僚にアクセス {#access-coworker}
-
-Adobe CampaignでCoworkerを使用するには、次の2つの方法があります。
-
-* **Campaign Web:**&#x200B;右側のパネルで、Campaign Web インターフェイスから直接Coworkerを開きます。
-* **Coworker アプリケーションで：** Coworkerをスタンドアロンのフルページ エクスペリエンスとして開きます。
-
-両方のオプションで、接続しているCampaign インスタンスを使用します。
-
-### Campaign Webから同僚を開く {#access-campaign-web}
-
-1. Campaign Webで、上部バーの&#x200B;**[!UICONTROL 同僚に質問]** アイコンをクリックします。
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. 画面の右側に「**[!UICONTROL 同僚に質問]**」パネルが開きます。 提案されたプロンプトのいずれかを選択するか、**[!UICONTROL 同僚に何かを依頼]** フィールドに独自のリクエストを入力します。
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-表示されるプロンプトは、使用しているページによって異なります。 [提案されたプロンプト &#x200B;](#suggested-prompts)を参照してください。
-
-### Coworker アプリケーションを開く {#access-coworker-app}
-
-1. Adobe IDでAdobe CX Enterpriseにログインします。
-
-1. **[!UICONTROL クイックアクセス]** セクションで、**[!UICONTROL 同僚]**&#x200B;をクリックします。
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. 提案されたプロンプトのいずれかを選択するか、**[!UICONTROL 同僚に何かを依頼]** フィールドに独自のリクエストを入力します。
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### 2つのオプションの比較 {#compare-access}
-
-| | Campaign Webで直接 | 新しいアプリケーションを使って |
-|---|---|---|
-| **開く場所** | Campaign Webの右側にあるパネルで、**[!UICONTROL 同僚に質問]** アイコン | CX Enterprise **[!UICONTROL クイックアクセス]** セクションのフルページ体験として |
-| **開始点** | 使用中のCampaign Web ページ | **[!UICONTROL もっと知る]**&#x200B;の提案プロンプトが表示された同僚のホームページ |
-| **プロンプト候補** | 関連するページが表示されます | 一般的な提案プロンプト |
-| **ナビゲーション** | パネルコントロール新しいチャットを開始するには、パネルを展開して閉じます | **[!UICONTROL 新しいチャット]**、**[!UICONTROL ホーム]**、**[!UICONTROL チャット]**、**[!UICONTROL アーティファクト]**&#x200B;および&#x200B;**[!UICONTROL カスタマイズ]**&#x200B;のナビゲーションパネル、および最近の会話 |
-| **キャンペーンスキル** | 共通のスキル | 共通のスキル |
-
-アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
-
-## 仕組み {#how-it-works}
-
-Campaign MCP サーバーは、CoworkerなどのAI アシスタントをAdobe Campaign インスタンスに直接接続します。
-
-1. 質問したり、日常言語でタスクを説明したりします。
-1. CoworkerはCampaign MCP サーバーにリクエストを送信し、それを安全なCampaign アクションに変換します。
-1. Campaign MCP サーバーは、Campaign インスタンス（ワークフロー、配信、レポート、データモデル）でこれらのアクションを実行し、結果をCoworkerに返します。
-
-全て自分のインスタンスで実行します。 すべてのアクションは、Adobe ログインとCampaign権限で実行されるため、Campaignで既に表示および実行が許可されているもののみを表示および実行できます。
-
-## 基本を学ぶ {#get-started}
-
-1. **Connect:** Coworkerは、アクセス可能なCampaign インスタンスを表示します。
-1. **探索：**&#x200B;最初に、何が実行されているか、何が失敗したか、どのように実行したか、という質問から始めます。
-1. **ワークフローと配信のドラフトを作成し、各変更を承認します。**
-
-## 実行できること {#what-you-can-do}
-
 Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを提供します。
 
-* **見つける：** キャンペーン、ワークフロー、配信、テンプレートを検索し、1つのオブジェクトの詳細を確認します。
-* **ワークフローを作成：** ワークフローを記述し、レビュー用に検証されたドラフトを取得します。
-* **実行と監視：** ワークフローを制御し、実行が失敗する理由を理解します。
-* **配信と内容：**&#x200B;電子メール、SMS、iOS プッシュおよびAndroid プッシュ配信を作成および更新します。
-* **Assets:**&#x200B;画像とファイルをアップロード、公開、添付します。
-* **パフォーマンスレポート：** Adobe Campaignの18の組み込み配信レポートをデータとして取得します。
-* **データモデル：** スキーマを探索し、カスタムテーブルを使用してデータモデルを拡張します。
+* **[もっと知る](#discover):** キャンペーン、ワークフロー、配信、テンプレートを検索し、1つのオブジェクトの詳細を取得します。
+* **[ワークフローを作成](#build-workflows):** ワークフローを記述し、レビュー用に検証されたドラフトを取得します。
+* **[実行して監視](#run-monitor):** ワークフローを制御し、実行が失敗する理由を理解します。
+* **[配信とコンテンツ &#x200B;](#deliveries):**&#x200B;電子メール、SMS、iOS プッシュおよびAndroid プッシュ配信を作成および更新します。
+* **[Assets](#assets):**&#x200B;画像とファイルをアップロード、公開、添付します。
+* **[パフォーマンスレポート &#x200B;](#reporting):** Campaignの18の組み込み配信レポートをデータとして取得します。
+* **[データモデル &#x200B;](#data-model):** スキーマを探索し、カスタムテーブルを使用してデータモデルを拡張します。
 
 各機能について説明し、使用できるプロンプトの例を示します。
 
-### 最新情報 {#discover}
+## 最新情報 {#discover}
 
 コンソールでクエリを作成する代わりに、ビジネス用語で検索します。
 
@@ -162,7 +77,7 @@ Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを
 
 +++
 
-### ワークフローの構築 {#build-workflows}
+## ワークフローの構築 {#build-workflows}
 
 必要なワークフローを説明し、ドラフトのレビューを依頼します。 ドラフトを承認するまで、Campaignには何も書き込まれません。
 
@@ -182,7 +97,7 @@ Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを
 
 +++
 
-### ワークフローの実行と監視 {#run-monitor}
+## ワークフローの実行と監視 {#run-monitor}
 
 ワークフローを継続的に実行して、停止する理由を把握します。
 
@@ -209,7 +124,7 @@ Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを
 
 +++
 
-### 配信とコンテンツ {#deliveries}
+## 配信とコンテンツ {#deliveries}
 
 テンプレートから電子メール、SMS、iOSプッシュ通知、Androidプッシュ配信を作成および調整できます。
 
@@ -231,7 +146,7 @@ Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを
 
 +++
 
-### Assets {#assets}
+## Assets {#assets}
 
 メッセージに画像とファイルを取り込みます。
 
@@ -246,7 +161,7 @@ Adobe Adobe Campaignでは、チームメンバーが次のようなスキルを
 
 +++
 
-### パフォーマンスレポート {#reporting}
+## パフォーマンスレポート {#reporting}
 
 Adobe Campaignに組み込まれた18種類の配信レポートを、1つの配信リスト、またはキャンペーン全体のデータとして取得できます。 レートは実際の合計から再計算されるので、結合されたレポートは正確な状態を維持します。
 
@@ -264,7 +179,7 @@ Adobe Campaignに組み込まれた18種類の配信レポートを、1つの配
 
 +++
 
-### データモデル {#data-model}
+## データモデル {#data-model}
 
 データモデルの理解と拡張。
 
@@ -290,7 +205,7 @@ Adobe Campaignに組み込まれた18種類の配信レポートを、1つの配
 
 +++
 
-## プロンプトの候補 {#suggested-prompts}
+## 提案されたプロンプト {#suggested-prompts}
 
 Campaign インターフェイスのページからCoworkerを開くと、そのページに関連するプロンプトが表示されます。 そのまま使用することも、ご自身の質問の出発点として使用することもできます。
 
@@ -367,57 +282,3 @@ Campaign インターフェイスのページからCoworkerを開くと、その
 1. **レポート：**&#x200B;配信を送信すると、開封数、クリック数、バウンス数が取得されます。
 
 何かを変更する各ステップを承認し、Campaignから配信を送信します。
-
-## 組み込みのガードレール {#guardrails}
-
-共同作業は強力で、常にコントロールできます。
-
-* **すべての変更を承認します：** Campaignに書き込んだものは、最初に承認を求めます。
-* **最初にプレビュー：** ドラフト、シミュレーション、データベースのプレビューは、何かが実際になる前に表示されます。
-* **お客様の権限が適用されます：** AdobeへのログインとCampaignの権限によって、許可される内容が決まります。
-* **保護オブジェクト：**&#x200B;組み込みのテンプレートとワークフロー、および実行中のワークフローは編集できません。 ドラフト配信と停止したワークフローのみを編集できます。
-* **誤って送信することはありません：**&#x200B;同僚は配信を準備できますが、送信やスケジュールを設定することはできません。 Campaignでの滞在の送信。
-* **安全な編集：** オブジェクトを上書きすると、バックアップが保持され、他のユーザーがその間にオブジェクトを変更した場合、編集は拒否されます。
-* **書き込み前の検証：** リンク、参照、チャネル、スキーマ定義は、保存される前にチェックされます。
-* **データの最小化：** ログテキストで顧客データを引用できるため、ログサンプルはデフォルトでオフになっています。
-
-## 現在の範囲 {#scope}
-
-**現在サポート中**
-
-* 電子メール、SMS、iOSプッシュ通知、Androidプッシュ配信。
-* マーケティング配信とテンプレート：
-* アクセスできる任意のCampaign インスタンス。
-
-**まだサポートされていないか、設計されています**
-
-* Campaignでの送信とスケジュールの滞在。
-* ダイレクトメールとソーシャルチャネルはまだサポートされていません。
-* トランザクションメッセージ（メッセージセンター）は、まもなく送信されます。
-* AIで生成されたドラフトを確認する：複雑なフィルターは、Campaignで最終的な調整が必要な場合があります。
-
-## FAQ {#faq}
-
-+++**同僚がサポートするCampaign バージョンはどれですか？**
-
-共同作業スキルは、Adobe Campaign v8で動作します。 Campaign Classic v7およびCampaign Standardはサポートされていません。
-
-+++
-
-+++**同僚は配信を送信できますか？**
-
-いいえ。 チームメンバーは配信を作成、準備し、ターゲティングとパーソナライゼーションを確認できますが、送信とスケジュールの設定はCampaign内で保持されます。
-
-+++
-
-+++**同僚は自分の承認なしに自分のデータを変更できますか？**
-
-いいえ。 Campaignに書き込む内容は、最初に承認を求め、Campaignの権限はすべてのアクションに適用されます。
-
-+++
-
-+++**Campaignのスキルとツールの完全なリストはどこにありますか？**
-
-[Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
-
-+++
