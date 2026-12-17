@@ -25,7 +25,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
 ht-degree: 25%
@@ -40,7 +40,7 @@ ht-degree: 25%
 
 LINE は、無料のインスタントメッセージ、音声およびビデオ通話用のアプリケーションで、すべてのモバイルデバイスと PC で利用できます。 Adobe Campaign を使用して、LINE メッセージを送信できます。 スタンドアロン配信またはワークフローで、他のチャネルと並行してLINEを使用します。
 
-![&#x200B; モバイルデバイスで受信したLINE メッセージの例](assets/line-message.png)
+![ モバイルデバイスで受信したLINE メッセージの例](assets/line-message.png)
 
 * **[!UICONTROL 配信]**: SMSまたはプッシュ通知と同様に、左側のパネルの&#x200B;**[!UICONTROL 配信]** メニューからスタンドアロンのLINE配信を作成します。 [詳細情報](send-line.md)。
 

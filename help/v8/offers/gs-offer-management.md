@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '763'
 ht-degree: 100%
@@ -48,7 +48,7 @@ and check the [Campaign Web and client console capability matrix](../get-started
 * **オファーカタログとカテゴリ** - オファーは、**カテゴリ**&#x200B;とサブカテゴリの階層型カタログに整理されます。 各カテゴリでは、実施要件ルール、有効期限、**アプリケーションのテーマ**&#x200B;を共有できます。 デザイン環境には、すべてのオファーを受信するデフォルトのカテゴリが用意されています。
 
 <!--
-To configure categories in depth — including sub-categories, fallback categories, and theme management — refer to the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-catalog/interaction-offer-catalog.html?lang=ja){target="_blank"}.
+To configure categories in depth — including sub-categories, fallback categories, and theme management — refer to the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-catalog/interaction-offer-catalog.html){target="_blank"}.
 -->
 
 * **オファー** - 独自の実施期間、ターゲットフィルター、重み付けおよびコンテンツを持つ、個別のオファー。 オファーは、受信者に表示される前に承認およびデプロイされます。 [詳細情報](create-offer.md)

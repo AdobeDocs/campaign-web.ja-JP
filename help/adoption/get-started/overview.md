@@ -43,7 +43,7 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b4c02b038a1cb398f61d30a601b0df61f23f0432
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '1602'
 ht-degree: 90%
@@ -144,7 +144,7 @@ Campaign Standard ユーザーが Adobe Campaign v8 に移行する場合は、�
 
   ![](../../v8/email/assets/full-email-2.png){zoomable="yes"}
 
-  様々なメールテンプレートを提供し、画像を生成および再生成します。 コンテンツの生成について詳しくは、[このセクション &#x200B;](../../v8/content/generative-full-content.md)を参照してください。 Adobe Campaign v8では、[電子メール &#x200B;](../../v8/content/generative-full-content.md)、[SMS](../../v8/content/generative-text.md)、[&#x200B; プッシュ &#x200B;](../../v8/content/generative-full-content.md)に対して利用可能な「コンテンツを生成」が用意されています。
+  様々なメールテンプレートを提供し、画像を生成および再生成します。 コンテンツの生成について詳しくは、[このセクション ](../../v8/content/generative-full-content.md)を参照してください。 Adobe Campaign v8では、[電子メール ](../../v8/content/generative-full-content.md)、[SMS](../../v8/content/generative-text.md)、[ プッシュ ](../../v8/content/generative-full-content.md)に対して利用可能な「コンテンツを生成」が用意されています。
 
 * **アップグレードされた SMS インフラストラクチャ - SMS v2.0**
 
@@ -269,5 +269,5 @@ Adobe Campaign v8 の新しいユーザーエクスペリエンスについて�
 
 Adobe constantly evaluates product capabilities to identify older features that should be replaced with more modern alternatives to improve overall customer value, always under careful consideration of backward compatibility.
 
-Please refer to [this documentation for information on deprecated items](https://experienceleague.adobe.com/ja/docs/campaign-standard/using/release-notes/deprecated-features).
+Please refer to [this documentation for information on deprecated items](https://experienceleague.adobe.com/en/docs/campaign-standard/using/release-notes/deprecated-features).
 -->
