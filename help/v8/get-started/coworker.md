@@ -66,8 +66,8 @@ Adobe Workfrontは、Adobeの会話型エクスペリエンスとビジネスア
 
 詳しくは、同僚のドキュメントを参照してください。
 
-* [同僚チャットの基本](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
-* [同僚チャットの使用例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
+* [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
+* [同僚チャットの使用例](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign スキル、その背後にあるツール、サンプルプロンプト。
 
 ## 仕組み {#how-it-works}
 

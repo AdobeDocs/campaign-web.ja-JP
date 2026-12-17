@@ -88,4 +88,4 @@ Adobe CampaignでCoworkerを使用するには、次の2つの方法がありま
 | **ナビゲーション** | パネルコントロール新しいチャットを開始するには、パネルを展開して閉じます | **[!UICONTROL 新しいチャット]**、**[!UICONTROL ホーム]**、**[!UICONTROL チャット]**、**[!UICONTROL アーティファクト]**&#x200B;および&#x200B;**[!UICONTROL カスタマイズ]**&#x200B;のナビゲーションパネル、および最近の会話 |
 | **キャンペーンスキル** | 共通のスキル | 共通のスキル |
 
-アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
+アクセス オプションとその可用性について詳しくは、[同僚チャットの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。

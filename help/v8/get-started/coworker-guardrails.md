@@ -91,4 +91,4 @@ ht-degree: 0%
 
 * **Campaignのスキルとツールの完全なリストはどこにありますか？**
 
-  [Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
+  [Coworker Chatの使用例：Campaign](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}を参照してください。
