@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 83%
 ---
 # 終了 {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_orchestration_signal"
 >title="外部シグナル"
 >abstract="終了アクティビティパラメーターにおける、外部信号セクションのプレースホルダー。 オーケストレーションキャンペーンでのみ使用できます。 削除しない"
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ワークフローの終了をオプションの終了アクティビティでマークし、「結合」を使用して選択した以前のアクティビティをインバウンドトランジションとして接続する方法を説明します。これにより、キャンバスでプロセスの終了場所を明確に確認できます。
+
+>[!ENDSHADEBOX]
 
 **終了**&#x200B;アクティビティは&#x200B;**フロー制御**&#x200B;アクティビティです。 ワークフローの終了をグラフィカルにマークできます。 このアクティビティはオプションです。
 
