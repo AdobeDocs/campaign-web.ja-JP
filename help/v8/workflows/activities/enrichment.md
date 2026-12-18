@@ -17,23 +17,29 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 87%
 ---
 # エンリッチメント {#enrichment}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
->title="外部データベースの強化"
->abstract="「エンリッチメント」または「オーディエンスを構築」アクティビティで、外部データベースのデータをエンリッチメントできるようになりました。"
+>title="外部データベースのエンリッチメント"
+>abstract="「エンリッチメント」または「オーディエンスを作成」アクティビティで、外部データベースのデータのエンリッチメントを実行できるようになりました。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="エンリッチメントアクティビティ"
 >abstract="**エンリッチメント**&#x200B;アクティビティでは、データベースからの追加情報を使用してターゲットデータを強化できます。 一般的に、セグメント化アクティビティの後のワークフローで使用されます。"
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、エンリッチメント アクティビティの追加、作業用テーブルとデータベース レコード間のリンクの作成、外部データベース フィールドの組み込み方法を説明します。これにより、セグメント化とパーソナライゼーションのための追加情報を使用して、ターゲットとなる母集団を強化できます。
+
+>[!ENDSHADEBOX]
 
 **エンリッチメント**&#x200B;アクティビティは、**ターゲティング**&#x200B;アクティビティです。 データベースからの追加情報を使用してターゲットデータを強化します。 一般的に、セグメント化アクティビティの後のワークフローで使用されます。
 
@@ -169,7 +175,7 @@ ht-degree: 87%
 1. 使用するFDA外部アカウントをSelectしてから、使用するテーブルの名前を参照または入力します。
 1. 必要な列をSelectし、**追加**&#x200B;をクリックします。
 
-   外部データベース ボタンを表示する![&#x200B; スクリーンショット &#x200B;](../assets/workflow-enrichment8.png)
+   外部データベース ボタンを表示する![ スクリーンショット ](../assets/workflow-enrichment8.png)
 
 1. **[!UICONTROL 紐付け条件]** セクションで、**[!UICONTROL Source]**&#x200B;属性と&#x200B;**[!UICONTROL Destination]**&#x200B;外部列を定義して、データを紐付けます。 **[!UICONTROL 結合を追加]**&#x200B;をクリックすると、複数の結合を追加できます。
 
@@ -187,7 +193,7 @@ ht-degree: 87%
 
 1. 必要に応じて、**[!UICONTROL フィルターを作成]**&#x200B;をクリックして、クエリモデラーを使用して外部データをフィルタリングします。 [詳しくは、クエリモデラーの操作方法を参照してください](../../query/query-modeler-overview.md)。
 
-   外部データベース設定を示す![&#x200B; スクリーンショット &#x200B;](../assets/workflow-enrichment8.png)
+   外部データベース設定を示す![ スクリーンショット ](../assets/workflow-enrichment8.png)
 
 追加されたフィールドには、アクティビティ名とテーブル名を使用してラベルが付けられます。
 
@@ -259,7 +265,7 @@ ht-degree: 87%
 
 ワークフロー内で、エンリッチメントアクティビティから取得したオファーを配信で使用する場合は、次の手順に従います。
 
-1. 配信アクティビティを開き、コンテンツ編集に移動します。 「**[!UICONTROL オファー設定]**」ボタンをクリックし、ドロップダウンリストでオファーに対応する&#x200B;**[!UICONTROL オファースペース]**&#x200B;を選択します。
+1. 配信アクティビティを開き、コンテンツ編集に移動します。 「**[!UICONTROL オファー設定]**」ボタンをクリックし、ドロップダウンリストでオファーに対応する&#x200B;**[!UICONTROL オファースペース]**を選択します。
 エンリッチメントアクティビティからのオファーのみを表示する場合は、**[!UICONTROL 提案]**&#x200B;の数を 0 に設定し、変更を保存します。
 
    ![](../assets/offers-settings.png)
