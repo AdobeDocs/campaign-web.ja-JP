@@ -23,18 +23,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '967'
-ht-degree: 56%
+source-wordcount: '1001'
+ht-degree: 57%
 ---
 # 承認プロセスの管理 {#campaign-approvals}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn2"
 >title="その他の承認タイプ"
->abstract="コンテンツとターゲットの承認に加えて、キャンペーン配信に予算と配信の開始の承認を必要とできるようになりました。"
+>abstract="コンテンツとターゲットの承認に加えて、Campaign 配信で予算と配信開始の承認を必須にできるようになりました。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ja" text="リリースノートを参照してください"
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、キャンペーン配信を送信する前に品質管理を確保できるように、承認設定の設定方法、承認用のコンテンツまたはターゲットの送信方法、送信の承認方法または却下の方法、およびステータスの追跡方法について説明します。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
