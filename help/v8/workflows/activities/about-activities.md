@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 100%
+source-wordcount: '655'
+ht-degree: 94%
 ---
 # ワークフローアクティビティについて {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、各ワークフローに適切な構成要素を選択できるように、オーディエンス操作のターゲティングアクティビティ、母集団データを操作するデータ管理アクティビティ、メッセージのチャネルおよびフロー制御アクティビティから選択する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ワークフローアクティビティは、3 つのカテゴリにグループ化されます。 使用可能なアクティビティは、コンテキストに応じて異なる場合があります。
 

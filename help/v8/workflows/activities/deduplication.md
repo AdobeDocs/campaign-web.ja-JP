@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 82%
+source-wordcount: '869'
+ht-degree: 78%
 ---
 # 重複の除外 {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 82%
 >id="acw_orchestration_deduplication_settings"
 >title="重複排除設定"
 >abstract="受信データ内の重複を削除するには、以下のフィールドで「重複排除 - 重複」メソッドを定義します。 デフォルトでは、1 つのレコードのみが保持されます。 また、式または属性に基づいて「重複排除 - 重複」モードを選択します。 デフォルトでは、重複から除外するレコードはランダムに選択されます。"
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;重複排除を使用してインバウンド母集団から重複レコードを削除する方法、重複を識別および保持する方法を設定する方法、および例に示すように、除外されたプロファイルを再利用可能なオーディエンスに保持する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **重複排除 - 重複**&#x200B;アクティビティは、**ターゲティング**&#x200B;アクティビティです。 このアクティビティでは、受信者リストに重複したプロファイルなど、インバウンドアクティビティの結果から重複を削除します。 **重複排除 - 重複**&#x200B;アクティビティは、通常、ターゲティングアクティビティの後と、ターゲットデータを使用するアクティビティの前に使用されます。
 

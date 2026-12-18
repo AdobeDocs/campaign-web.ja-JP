@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
-ht-degree: 94%
+source-wordcount: '1862'
+ht-degree: 92%
 ---
 # アクティビティをオーケストレーション {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;視覚的なワークフローキャンバスでアクティビティを追加および接続する方法、ツールバーを使用してダイアグラムを移動および操作する方法、およびワークフローを整理するために変更を保存または破棄する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ワークフローメニューまたはキャンペーン内で[ワークフローを作成](create-workflow.md)したら、実行される様々なタスクの調整を開始できます。 これを行うために、ワークフローダイアグラムを構築できる視覚的なキャンバスが用意されています。 このダイアグラムに様々なアクティビティを追加し、順番に接続できます。 キャンバスの周囲に水平スクロールバーと垂直スクロールバーが表示され、表示する領域に直接ドラッグして大きなワークフローを移動できます。
 

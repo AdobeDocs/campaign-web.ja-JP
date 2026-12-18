@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 100%
+source-wordcount: '887'
+ht-degree: 95%
 ---
 # 紐付け {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 100%
 >id="acw_orchestration_reconciliation_complement"
 >title="紐付けで補集合を生成"
 >abstract="紐付けで補集合を生成"
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;既存のワークフローに依存する前に、クライアントコンソールの互換性を確認しながら、未識別のデータを既存のリソースにリンクする調整のベストプラクティスを適用し、アクティビティを設定し、インポートされたファイルの例に従う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **紐付け**&#x200B;アクティビティは、**ターゲティング**&#x200B;アクティビティで、Adobe Campaign データベース内のデータとワークテーブル内のデータ（外部ファイルから読み込まれたデータなど）との間のリンクを定義します。
 
